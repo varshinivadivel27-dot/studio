@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "tip-1",
+      "description": "A well-organized refrigerator.",
+      "imageUrl": "https://images.unsplash.com/photo-1721825172340-b82e746158be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b3JnYW5pemVkJTIwcmVmcmlnZXJhdG9yfGVufDB8fHx8MTc1ODg3OTIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "organized refrigerator"
+    },
+    {
+      "id": "tip-2",
+      "description": "Fresh herbs in glasses of water.",
+      "imageUrl": "https://images.unsplash.com/photo-1758657996602-717fa28bc0b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnJlc2glMjBoZXJic3xlbnwwfHx8fDE3NTg4NzkyMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh herbs"
+    },
+    {
+      "id": "tip-3",
+      "description": "Clear containers with labels for leftovers.",
+      "imageUrl": "https://images.unsplash.com/photo-1597514402413-17eac2b501c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmb29kJTIwY29udGFpbmVyc3xlbnwwfHx8fDE3NTg4NzkyMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food containers"
+    },
+    {
+      "id": "tip-4",
+      "description": "A person making a shopping list.",
+      "imageUrl": "https://images.unsplash.com/photo-1623265300459-dfc7609a0a55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaG9wcGluZyUyMGxpc3R8ZW58MHx8fHwxNzU4ODc5MjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping list"
+    }
+  ]
 }

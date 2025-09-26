@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/scan-grocery-item.ts';
+import '@/ai/flows/suggest-recipes-from-inventory.ts';
