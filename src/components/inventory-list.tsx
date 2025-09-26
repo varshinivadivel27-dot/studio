@@ -71,7 +71,7 @@ export function InventoryList() {
                 size="sm"
                 onClick={() => removeInventoryItem(item.id)}
               >
-                Used
+                Weet
               </Button>
               <Button
                 variant="destructive"
